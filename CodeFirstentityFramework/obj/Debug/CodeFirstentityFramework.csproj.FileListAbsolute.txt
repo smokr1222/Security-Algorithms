@@ -1,0 +1,31 @@
+D:\Teaching materials\المواد التدريسية للأعوام\الفصل الدراسي الأول\2024-2025\Visual Programming\L4\SeconddatabaseAPP\CodeFirstentityFramework\bin\Debug\CodeFirstentityFramework.exe.config
+D:\Teaching materials\المواد التدريسية للأعوام\الفصل الدراسي الأول\2024-2025\Visual Programming\L4\SeconddatabaseAPP\CodeFirstentityFramework\bin\Debug\CodeFirstentityFramework.exe
+D:\Teaching materials\المواد التدريسية للأعوام\الفصل الدراسي الأول\2024-2025\Visual Programming\L4\SeconddatabaseAPP\CodeFirstentityFramework\bin\Debug\CodeFirstentityFramework.pdb
+D:\Teaching materials\المواد التدريسية للأعوام\الفصل الدراسي الأول\2024-2025\Visual Programming\L4\SeconddatabaseAPP\CodeFirstentityFramework\bin\Debug\EntityFramework.dll
+D:\Teaching materials\المواد التدريسية للأعوام\الفصل الدراسي الأول\2024-2025\Visual Programming\L4\SeconddatabaseAPP\CodeFirstentityFramework\bin\Debug\EntityFramework.SqlServer.dll
+D:\Teaching materials\المواد التدريسية للأعوام\الفصل الدراسي الأول\2024-2025\Visual Programming\L4\SeconddatabaseAPP\CodeFirstentityFramework\bin\Debug\EntityFramework.xml
+D:\Teaching materials\المواد التدريسية للأعوام\الفصل الدراسي الأول\2024-2025\Visual Programming\L4\SeconddatabaseAPP\CodeFirstentityFramework\bin\Debug\EntityFramework.SqlServer.xml
+D:\Teaching materials\المواد التدريسية للأعوام\الفصل الدراسي الأول\2024-2025\Visual Programming\L4\SeconddatabaseAPP\CodeFirstentityFramework\obj\Debug\CodeFirstentityFramework.csproj.AssemblyReference.cache
+D:\Teaching materials\المواد التدريسية للأعوام\الفصل الدراسي الأول\2024-2025\Visual Programming\L4\SeconddatabaseAPP\CodeFirstentityFramework\obj\Debug\CodeFirstentityFramework.Employess.resources
+D:\Teaching materials\المواد التدريسية للأعوام\الفصل الدراسي الأول\2024-2025\Visual Programming\L4\SeconddatabaseAPP\CodeFirstentityFramework\obj\Debug\CodeFirstentityFramework.Properties.Resources.resources
+D:\Teaching materials\المواد التدريسية للأعوام\الفصل الدراسي الأول\2024-2025\Visual Programming\L4\SeconddatabaseAPP\CodeFirstentityFramework\obj\Debug\CodeFirstentityFramework.csproj.GenerateResource.cache
+D:\Teaching materials\المواد التدريسية للأعوام\الفصل الدراسي الأول\2024-2025\Visual Programming\L4\SeconddatabaseAPP\CodeFirstentityFramework\obj\Debug\CodeFirstentityFramework.csproj.CoreCompileInputs.cache
+D:\Teaching materials\المواد التدريسية للأعوام\الفصل الدراسي الأول\2024-2025\Visual Programming\L4\SeconddatabaseAPP\CodeFirstentityFramework\obj\Debug\CodeFirstentityFramework.csproj.CopyComplete
+D:\Teaching materials\المواد التدريسية للأعوام\الفصل الدراسي الأول\2024-2025\Visual Programming\L4\SeconddatabaseAPP\CodeFirstentityFramework\obj\Debug\CodeFirstentityFramework.exe
+D:\Teaching materials\المواد التدريسية للأعوام\الفصل الدراسي الأول\2024-2025\Visual Programming\L4\SeconddatabaseAPP\CodeFirstentityFramework\obj\Debug\CodeFirstentityFramework.pdb
+C:\Users\AlShaheen\Desktop\SeconddatabaseAPP\CodeFirstentityFramework\bin\Debug\CodeFirstentityFramework.exe.config
+C:\Users\AlShaheen\Desktop\SeconddatabaseAPP\CodeFirstentityFramework\bin\Debug\CodeFirstentityFramework.exe
+C:\Users\AlShaheen\Desktop\SeconddatabaseAPP\CodeFirstentityFramework\bin\Debug\CodeFirstentityFramework.pdb
+C:\Users\AlShaheen\Desktop\SeconddatabaseAPP\CodeFirstentityFramework\bin\Debug\EntityFramework.dll
+C:\Users\AlShaheen\Desktop\SeconddatabaseAPP\CodeFirstentityFramework\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\AlShaheen\Desktop\SeconddatabaseAPP\CodeFirstentityFramework\bin\Debug\EntityFramework.xml
+C:\Users\AlShaheen\Desktop\SeconddatabaseAPP\CodeFirstentityFramework\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\AlShaheen\Desktop\SeconddatabaseAPP\CodeFirstentityFramework\obj\Debug\CodeFirstentityFramework.csproj.AssemblyReference.cache
+C:\Users\AlShaheen\Desktop\SeconddatabaseAPP\CodeFirstentityFramework\obj\Debug\CodeFirstentityFramework.csproj.SuggestedBindingRedirects.cache
+C:\Users\AlShaheen\Desktop\SeconddatabaseAPP\CodeFirstentityFramework\obj\Debug\CodeFirstentityFramework.Properties.Resources.resources
+C:\Users\AlShaheen\Desktop\SeconddatabaseAPP\CodeFirstentityFramework\obj\Debug\CodeFirstentityFramework.csproj.GenerateResource.cache
+C:\Users\AlShaheen\Desktop\SeconddatabaseAPP\CodeFirstentityFramework\obj\Debug\CodeFirstentityFramework.csproj.CoreCompileInputs.cache
+C:\Users\AlShaheen\Desktop\SeconddatabaseAPP\CodeFirstentityFramework\obj\Debug\CodeFirstentityFramework.csproj.CopyComplete
+C:\Users\AlShaheen\Desktop\SeconddatabaseAPP\CodeFirstentityFramework\obj\Debug\CodeFirstentityFramework.exe
+C:\Users\AlShaheen\Desktop\SeconddatabaseAPP\CodeFirstentityFramework\obj\Debug\CodeFirstentityFramework.pdb
+C:\Users\AlShaheen\Desktop\SeconddatabaseAPP\CodeFirstentityFramework\obj\Debug\CodeFirstentityFramework.student.resources
